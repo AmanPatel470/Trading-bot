@@ -1,0 +1,6 @@
+2026-04-16 00:01:39,329 [INFO] Submitting order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-04-16 00:01:39,330 [ERROR] Error placing order: API Secret required for private endpoints
+2026-04-16 00:03:02,480 [INFO] Submitting order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-04-16 00:03:04,076 [ERROR] Error placing order: APIError(code=-1021): Timestamp for this request was 1000ms ahead of the server's time.
+2026-04-16 00:05:17,114 [INFO] Submitting order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-04-16 00:05:19,249 [INFO] Order placed: {'orderId': 13037537098, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ8f67b77b89ac7bb425df54', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776278118831}
